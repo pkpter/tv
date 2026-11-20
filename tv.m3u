@@ -4,7 +4,7 @@
 #EXT-X-SUB-URL https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u
 
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV99.png" group-title="订阅网址",CCTV999
-https://cdn.jsdelivr.net/gh/pkpter/tv/tv2.m3u
+https://cdn.jsdelivr.net/gh/pkpter/tv/tv.m3u
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV9999.png" group-title="订阅网址",CCTV9999
 https://live.445569.xyz/live.m3u
 
